@@ -1,0 +1,3 @@
+# Willkommen zum MyCargonaut Wiki
+
+MyCargonaut ist eine Online-Plattform zur vermittlung von Fahrten. Es können aber zusätzlich zu Personentransporten auch Fahrten ausschließlich für Cargo angeboten, gesucht und gebucht werden. Es verfügt im derzeitigen Stand über eine Registrierung und Anmeldung per E-Mail, welche über Firebase Auth abgewickelt wird. Das Portal hält sämtliche benötigten Funktionen auf jeweils dezidierten Seiten für den Nutzer bereit, so kann er zum Beispiel eine Fahrt anfragen, aber auch nur als Anbieter von Fahrten auftreten und diese über das Portal verwalten.
